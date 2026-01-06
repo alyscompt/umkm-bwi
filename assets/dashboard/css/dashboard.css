@@ -1,0 +1,356 @@
+/* Dashboard Custom Styles */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Statistics Cards */
+.stat-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card .card-body {
+    padding: 1.5rem;
+}
+
+.stat-icon {
+    opacity: 0.3;
+}
+
+.stat-card .card-title {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat-card .card-subtitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Chart Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    border: none;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Filter Panel */
+.filter-panel {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.filter-panel .form-label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #495057;
+    margin-bottom: 0.5rem;
+}
+
+.filter-panel .form-select,
+.filter-panel .form-control {
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+    transition: border-color 0.3s ease;
+}
+
+.filter-panel .form-select:focus,
+.filter-panel .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* DataTable Styles */
+#dataTable {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+#dataTable thead th {
+    background-color: #343a40;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    vertical-align: middle;
+    padding: 1rem;
+    border: none;
+}
+
+#dataTable tbody td {
+    padding: 0.75rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #dee2e6;
+}
+
+#dataTable tbody tr:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+#dataTable tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 5px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-detail {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.875rem;
+}
+
+/* Modal Styles */
+.modal-content {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    border-radius: 10px 10px 0 0;
+    border: none;
+    padding: 1.5rem;
+}
+
+.modal-body {
+    padding: 1.5rem;
+}
+
+.modal-body strong {
+    color: #495057;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.modal-body span {
+    color: #6c757d;
+    display: block;
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+}
+
+/* Loading Spinner */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .stat-card .card-title {
+        font-size: 1.5rem;
+    }
+    
+    .stat-icon {
+        display: none;
+    }
+    
+    .filter-panel .col-md-3 {
+        margin-bottom: 1rem;
+    }
+    
+    #dataTable {
+        font-size: 0.875rem;
+    }
+    
+    #dataTable thead th,
+    #dataTable tbody td {
+        padding: 0.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .stat-card .card-body {
+        padding: 1rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+}
+
+/* DataTables Pagination */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    border-radius: 5px;
+    margin: 0 2px;
+    padding: 0.5rem 0.75rem;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: #0d6efd !important;
+    color: white !important;
+    border: none !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #0d6efd !important;
+    color: white !important;
+    border: none !important;
+}
+
+/* DataTables Search */
+.dataTables_wrapper .dataTables_filter input {
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+    padding: 0.5rem;
+}
+
+.dataTables_wrapper .dataTables_filter input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+    outline: none;
+}
+
+/* DataTables Length */
+.dataTables_wrapper .dataTables_length select {
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+    padding: 0.5rem;
+}
+
+/* Chart Container */
+#chartKategori,
+#chartKategoriBar,
+#chartSkala,
+#chartStatus {
+    min-height: 600px;
+    width: 100%;
+    position: relative;
+}
+
+#chartKategori {
+    min-height: 600px !important;
+}
+
+#chartKategori svg,
+#chartSkala svg,
+#chartStatus svg {
+    width: 100% !important;
+    height: auto !important;
+}
+
+/* Ensure chart is visible */
+#chartKategori .apexcharts-canvas,
+#chartKategoriBar .apexcharts-canvas,
+#chartSkala .apexcharts-canvas,
+#chartStatus .apexcharts-canvas {
+    width: 100% !important;
+}
+
+/* Ensure chart container has enough space */
+#chartKategori .apexcharts-inner {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Ensure pie chart is centered within its container */
+#chartKategori .apexcharts-pie {
+    transform-origin: center center;
+}
+
+/* Chart body padding for better spacing */
+.card-body {
+    padding: 1.5rem;
+}
+
+#chartKategori .card-body {
+    padding: 2rem;
+}
+
+#chartKategoriBar .card-body {
+    padding: 2rem;
+}
+
+/* Chart Bar Kategori styling */
+#chartKategoriBar .apexcharts-bar-series {
+    transition: all 0.3s ease;
+}
+
+#chartKategoriBar .apexcharts-bar-series:hover {
+    opacity: 0.8;
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Utility Classes */
+.opacity-50 {
+    opacity: 0.5;
+}
+
+.text-white-50 {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* Legend styling for chart kategori */
+#chartKategori .apexcharts-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+#chartKategori .apexcharts-legend-series {
+    width: 50%;
+    margin: 4px 0;
+}
+
+#chartKategori .apexcharts-legend-text {
+    white-space: normal;
+}

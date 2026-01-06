@@ -1,0 +1,26 @@
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); ?>
+
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:15 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:16 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:24:16 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:19 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:19 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:19 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 01:26:20 --> 404 Page Not Found --> ip
+ERROR - 2025-08-15 08:07:10 --> 404 Page Not Found --> favicon.ico

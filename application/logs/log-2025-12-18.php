@@ -1,0 +1,19 @@
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); ?>
+
+ERROR - 2025-12-18 03:44:57 --> 404 Page Not Found --> favicon.ico
+ERROR - 2025-12-18 04:56:35 --> 404 Page Not Found --> favicon.ico
+ERROR - 2025-12-18 06:49:52 --> 404 Page Not Found --> env
+ERROR - 2025-12-18 06:49:53 --> 404 Page Not Found --> actuator
+ERROR - 2025-12-18 06:49:53 --> 404 Page Not Found --> appenv
+ERROR - 2025-12-18 06:49:54 --> 404 Page Not Found --> api
+ERROR - 2025-12-18 06:49:55 --> 404 Page Not Found --> nacos
+ERROR - 2025-12-18 06:49:56 --> 404 Page Not Found --> prod-api
+ERROR - 2025-12-18 06:49:56 --> 404 Page Not Found --> dev-api
+ERROR - 2025-12-18 06:49:57 --> 404 Page Not Found --> env%72
+ERROR - 2025-12-18 06:49:58 --> 404 Page Not Found --> actuato%72
+ERROR - 2025-12-18 06:49:58 --> 404 Page Not Found --> appenv%72
+ERROR - 2025-12-18 06:49:59 --> 404 Page Not Found --> api
+ERROR - 2025-12-18 06:50:00 --> 404 Page Not Found --> nacos
+ERROR - 2025-12-18 06:50:00 --> 404 Page Not Found --> prod-api
+ERROR - 2025-12-18 06:50:01 --> 404 Page Not Found --> dev-api
+ERROR - 2025-12-18 10:56:09 --> 404 Page Not Found --> favicon.ico

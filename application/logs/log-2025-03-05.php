@@ -1,0 +1,13 @@
+<?php  if ( ! defined('BASEPATH')) exit('No direct script access allowed'); ?>
+
+ERROR - 2025-03-05 02:39:01 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:04 --> 404 Page Not Found --> favicon.ico
+ERROR - 2025-03-05 02:39:11 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:11 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:25 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:25 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:29 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:51 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:39:58 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:52:15 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91
+ERROR - 2025-03-05 02:52:18 --> Severity: 8192  --> mysql_pconnect(): The mysql extension is deprecated and will be removed in the future: use mysqli or PDO instead /home/umkmbanyuwangika/public_html/system/database/drivers/mysql/mysql_driver.php 91

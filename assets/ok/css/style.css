@@ -1,0 +1,77 @@
+body {
+ 
+    font-family: Helvetica,Arial,sans-serif;
+    font-weight: 400;
+}
+
+
+.header{ 
+
+	background:url(../img/bg_koll.png) repeat;
+	padding:10px; 
+	
+	
+}
+
+
+.panel-smart { margin-left:10px; 
+    border-color:#d5e9f6; 
+	
+/* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#a2d4f2+0,ffffff+88,ffffff+100 */
+background: #a2d4f2; /* Old browsers */
+background: -moz-linear-gradient(top,  #a2d4f2 0%, #ffffff 88%, #ffffff 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  #a2d4f2 0%,#ffffff 88%,#ffffff 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  #a2d4f2 0%,#ffffff 88%,#ffffff 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a2d4f2', endColorstr='#ffffff',GradientType=0 ); /* IE6-9 */
+
+
+}
+
+
+.panel-smart > .panel-heading { 
+
+	height:45px; 
+	background:url(../img/panel_smart2.png) left no-repeat; 
+	margin-left:-22px; 
+	margin-top:10px;
+    color:#009;
+  	padding: 5px 5px 5px 35px; font-size:18px; font-weight:bold;
+	text-shadow: 0px 2px 3px #555;
+	font-style: italic;
+	
+}
+
+
+.panel-smart >.panel-body {
+    margin-top: -15px;
+}
+
+
+.section-padding {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+.dark-bg {
+	background-color: #2c3e50;
+}
+
+
+
+.white-bg {
+	background-color: #ffffff;
+}
+
+
+
+    #owl-demo .item{
+      margin: 3px;
+    }
+    #owl-demo .item img{
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+.dataTables_filter{ float:right;}

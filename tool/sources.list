@@ -1,0 +1,9 @@
+deb http://kambing.ui.ac.id/ubuntu lucid main restricted universe multiverse
+deb http://kambing.ui.ac.id/ubuntu lucid-updates main restricted universe multiverse
+deb http://kambing.ui.ac.id/ubuntu lucid-security main restricted universe multiverse
+deb http://kambing.ui.ac.id/ubuntu lucid-backports main restricted universe multiverse
+deb http://kambing.ui.ac.id/ubuntu lucid-proposed main restricted universe multiverse
+
+deb http://kambing.ui.ac.id/debian/ squeeze main contrib non-free
+deb http://kambing.ui.ac.id/debian/ squeeze-updates main contrib non-free
+deb http://kambing.ui.ac.id/debian-security/ squeeze/updates main contrib non-free

@@ -1,0 +1,9 @@
+.modal.fade:not(.in).right .modal-dialog {
+    -webkit-transform: translate3d(25%, 0, 0);
+    transform: translate3d(25%, 0, 0);
+}
+
+
+.more-link,.less-link{ border:1px solid; padding:2px; -webkit-border-radius: 3px;
+-moz-border-radius:3px;
+border-radius: 3px;}
