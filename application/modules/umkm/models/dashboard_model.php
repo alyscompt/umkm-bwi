@@ -311,6 +311,44 @@ class Dashboard_model extends CI_Model
     }
 
     /**
+     * Get count by jenis kelamin for pie chart
+     * Counts distinct id_data_badan_usaha to match the data shown in datatables
+     */
+    public function get_count_by_jenis_kelamin()
+    {
+        // Try with inner join first
+        $this->db->select("b3.jenis_kelamin, COUNT(DISTINCT u.id_data_badan_usaha) AS total", false);
+        $this->db->from($this->table . ' u');
+        $this->db->join('27_11_umkm_data_blok_3 b3', 'u.id_data_badan_usaha = b3.id_data_badan_usaha', 'inner');
+        $this->db->where('b3.jenis_kelamin IS NOT NULL');
+        $this->db->where('b3.jenis_kelamin !=', '');
+        $this->db->where("TRIM(b3.jenis_kelamin) != ''", null, false);
+        $this->db->group_by('b3.jenis_kelamin');
+        $this->db->order_by('total', 'DESC');
+        $query = $this->db->get();
+        
+        // Log query for debugging
+        log_message('debug', 'Jenis Kelamin Query: ' . $this->db->last_query());
+        log_message('debug', 'Jenis Kelamin Result Count: ' . $query->num_rows());
+        
+        $result = $query->result();
+        
+        // If no results, try a simpler query to check if data exists
+        if (empty($result)) {
+            log_message('debug', 'No results found, checking if blok_3 table has data...');
+            $this->db->select('COUNT(*) as total_rows');
+            $this->db->from('27_11_umkm_data_blok_3');
+            $this->db->where('jenis_kelamin IS NOT NULL');
+            $this->db->where('jenis_kelamin !=', '');
+            $check_query = $this->db->get();
+            $check_result = $check_query->row();
+            log_message('debug', 'Total rows in blok_3 with jenis_kelamin: ' . ($check_result ? $check_result->total_rows : 0));
+        }
+        
+        return $result;
+    }
+
+    /**
      * Get detail by ID
      */
     public function get_detail_by_id($id)

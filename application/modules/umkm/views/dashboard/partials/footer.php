@@ -19,6 +19,6 @@
     </script>
        <script src="<?php echo base_url('assets/dashboard/js/error-handler.js'); ?>"></script>
     <!-- Custom JS -->
-    <script src="<?php echo base_url('assets/dashboard/js/datatables-config.js'); ?>"></script>
-    <script src="<?php echo base_url('assets/dashboard/js/dashboard.js'); ?>"></script>
+    <script src="<?php echo base_url('assets/dashboard/js/datatables-ceks-config.js'); ?>"></script>
+    <script src="<?php echo base_url('assets/dashboard/js/dashb_dashboard.js'); ?>"></script>
 

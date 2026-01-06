@@ -343,6 +343,44 @@ $this->load->view('theme/admin', $data);
                     }
                     break;
                     
+                case 'jenis_kelamin':
+                    $data = $this->dashboard_model->get_count_by_jenis_kelamin();
+                    $chart_data = array(
+                        'labels' => array(),
+                        'series' => array()
+                    );
+                    
+                    // Log for debugging
+                    log_message('debug', 'Chart jenis_kelamin data count: ' . (is_array($data) ? count($data) : 0));
+                    
+                    if ($data && is_array($data) && count($data) > 0) {
+                        foreach ($data as $row) {
+                            // Handle both object and array format
+                            $jenis_kelamin = is_object($row) ? $row->jenis_kelamin : (isset($row['jenis_kelamin']) ? $row['jenis_kelamin'] : null);
+                            $total = is_object($row) ? $row->total : (isset($row['total']) ? $row['total'] : 0);
+                            
+                            // Normalize jenis kelamin values
+                            if (!empty($jenis_kelamin) && isset($total)) {
+                                // Convert to standard format
+                                $label = strtolower(trim($jenis_kelamin));
+                                if ($label == 'l' || $label == 'laki-laki' || $label == 'laki laki') {
+                                    $label = 'Laki-laki';
+                                } elseif ($label == 'p' || $label == 'perempuan') {
+                                    $label = 'Perempuan';
+                                } else {
+                                    $label = ucfirst($jenis_kelamin);
+                                }
+                                
+                                $chart_data['labels'][] = $label;
+                                $chart_data['series'][] = (int)$total;
+                            }
+                        }
+                    }
+                    
+                    // Log result
+                    log_message('debug', 'Chart jenis_kelamin result - labels: ' . count($chart_data['labels']) . ', series: ' . count($chart_data['series']));
+                    break;
+                    
                 default:
                     $chart_data = array('labels' => array(), 'series' => array(), 'error' => 'Invalid chart type');
             }

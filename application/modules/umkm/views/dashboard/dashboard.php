@@ -232,6 +232,22 @@ $statistics = $this->dashboard_model->get_statistics();
    
 </div>
 
+<!-- Jenis Kelamin Pie Chart Section -->
+<div class="row">
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-chart-pie"></i> Distribusi Jenis Kelamin
+                </h5>
+            </div>
+            <div class="card-body">
+                <div id="chartJenisKelamin"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
  <!-- Progress Bar Chart Section -->
 
    
